@@ -2,3 +2,5 @@ streamlit
 opencv-python-headless
 ultralytics
 pillow
+streamlit-webrtc
+av
