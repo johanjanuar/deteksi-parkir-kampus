@@ -64,7 +64,7 @@ def show_metrics_and_image(img_bgr, conf_threshold, kapasitas):
 
     st.image(annotated_rgb, caption="Hasil Deteksi Kendaraan", use_container_width=True)
 
-st.title("🚗 Deteksi Kendaraan Parkir Kampus")
+st.title("Deteksi Kendaraan Parkir Kampus")
 
 with st.sidebar:
     st.header("Pengaturan Parkir")
